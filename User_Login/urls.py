@@ -21,7 +21,12 @@ from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+
+    # your API routes
     path('api/auth/', include('accounts.urls')),
+
+    # 💙 ADD THIS (GOOGLE LOGIN ROUTES)
+    path('auth/', include('social_django.urls', namespace='social')),
 ]
 
 if settings.DEBUG:
