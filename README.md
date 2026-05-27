@@ -344,7 +344,7 @@ Redirect → /login
 
 ## 👨‍💻 Author
 
-**Abhishek**  
+**Nishi**  
 Built with Django 6.0.4 + React 18 + Vite — May 2026
 
 ---
